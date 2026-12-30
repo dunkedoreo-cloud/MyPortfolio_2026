@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <script>try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#top">Skip to main content</a>
@@ -53,69 +53,121 @@
     <section id="work">
       <p class="eyebrow">Selected work</p>
       <h2>Projects</h2>
-      <div class="grid">
-        <a class="card wide" data-category="business" href="https://dunkedoreo-cloud.github.io/rr-water-pos/" target="_blank" rel="noopener noreferrer">
-          <div class="devices">
-            <div class="laptop"><img loading="lazy" decoding="async" src="images/05-water-station-point-of-sale-screen.jpg" alt="Water station point-of-sale screen" width="960" height="600"></div>
-            <div class="phone"><img loading="lazy" decoding="async" src="images/06-water-station-pos-on-a-phone.jpg" alt="Water station POS on a phone" width="330" height="562"></div>
+      <div class="projects">
+        <article class="card project" data-category="business" style="--tone:#38bdf8">
+          <div class="p-info">
+            <div class="p-meta">
+              <span class="p-num">01</span>
+              <span class="tag">Business · Point of Sale</span>
+            </div>
+            <h3>R&amp;R Water Station POS</h3>
+            <p class="p-desc">Full-featured point-of-sale web app built for a water refilling station’s daily counter operations, from walk-in refills to delivery orders.</p>
+            <ul class="p-points">
+              <li>Cash and GCash checkout with built-in numpad and walk-in presets</li>
+              <li>Gallon inventory, loaned jug tracking, and delivery management</li>
+              <li>Shift totals, sales reports, and station settings in one workspace</li>
+            </ul>
+            <a class="btn p-cta" href="https://dunkedoreo-cloud.github.io/rr-water-pos/" target="_blank" rel="noopener noreferrer">View live site ↗</a>
           </div>
-          <h3>R&amp;R Water Station POS ↗</h3>
-          <p>Point of sale for a water refilling station: cash and GCash checkout, delivery tracking, inventory and sales reports.</p>
-        </a>
-
-        <a class="card wide" data-category="school" href="https://dunkedoreo-cloud.github.io/sync-in/" target="_blank" rel="noopener noreferrer">
-          <div class="devices trio">
-            <div class="phone"><img loading="lazy" decoding="async" src="images/07-sync-in-events.jpg" alt="Sync-in events" width="330" height="562"></div>
-            <div class="phone"><img loading="lazy" decoding="async" src="images/08-sync-in-sign-in.jpg" alt="Sync-in sign in" width="330" height="562"></div>
-            <div class="phone"><img loading="lazy" decoding="async" src="images/09-sync-in-admin.jpg" alt="Sync-in admin" width="330" height="562"></div>
+          <div class="p-visual">
+            <div class="devices">
+              <div class="laptop"><img loading="lazy" decoding="async" src="images/05-water-station-point-of-sale-screen.jpg" alt="Water station point-of-sale screen" width="960" height="600"></div>
+              <div class="phone"><img loading="lazy" decoding="async" src="images/06-water-station-pos-on-a-phone.jpg" alt="Water station POS on a phone" width="330" height="562"></div>
+            </div>
           </div>
-          <h3>Sync-in ↗</h3>
-          <p>Campus event attendance with a QR student pass, fines tracking and views for faculty and student government.</p>
-        </a>
+        </article>
 
-        <a class="card mini" data-category="school" style="--tone:#f08a96" href="https://dunkedoreo-cloud.github.io/PULSE/student/" target="_blank" rel="noopener noreferrer">
-          <div class="frame">
+        <article class="card project" data-category="school" style="--tone:#4ade80">
+          <div class="p-info">
+            <div class="p-meta">
+              <span class="p-num">02</span>
+              <span class="tag">Campus · Event Attendance</span>
+            </div>
+            <h3>Sync-in</h3>
+            <p class="p-desc">Mobile-first campus attendance and event pass platform connecting students, student government, and faculty in real time.</p>
+            <ul class="p-points">
+              <li>Universal QR student pass for fast event time-in and time-out</li>
+              <li>Automated attendance records, missed-event fines, and clearance status</li>
+              <li>Role-based views for students, SSG admins, and faculty turnout analytics</li>
+            </ul>
+            <a class="btn p-cta" href="https://dunkedoreo-cloud.github.io/sync-in/" target="_blank" rel="noopener noreferrer">View live site ↗</a>
+          </div>
+          <div class="p-visual">
+            <div class="devices trio">
+              <div class="phone"><img loading="lazy" decoding="async" src="images/07-sync-in-events.jpg" alt="Sync-in events" width="330" height="562"></div>
+              <div class="phone"><img loading="lazy" decoding="async" src="images/08-sync-in-sign-in.jpg" alt="Sync-in sign in" width="330" height="562"></div>
+              <div class="phone"><img loading="lazy" decoding="async" src="images/09-sync-in-admin.jpg" alt="Sync-in admin" width="330" height="562"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project" data-category="school" style="--tone:#f08a96">
+          <div class="p-info">
+            <div class="p-meta">
+              <span class="p-num">03</span>
+              <span class="tag">Campus · Student Portal</span>
+            </div>
+            <h3>PULSE</h3>
+            <p class="p-desc">Unified student portal designed to bring academic records, weekly class schedules, and campus updates into one clean interface.</p>
+            <ul class="p-points">
+              <li>Semester grades and GWA overview at a glance</li>
+              <li>Weekly class timetable with printed schedule scanning</li>
+              <li>Account balance, document requests, and school announcements</li>
+            </ul>
+            <a class="btn p-cta" href="https://dunkedoreo-cloud.github.io/PULSE/student/" target="_blank" rel="noopener noreferrer">View live site ↗</a>
+          </div>
+          <div class="p-visual">
             <div class="devices">
               <div class="laptop"><img loading="lazy" decoding="async" src="images/10-pulse-student-sign-in.jpg" alt="PULSE student sign-in" width="960" height="600"></div>
               <div class="phone"><img loading="lazy" decoding="async" src="images/11-pulse-on-a-phone.jpg" alt="PULSE on a phone" width="330" height="562"></div>
             </div>
           </div>
-          <div class="body">
-            <p class="tag">Education portal</p>
-            <h3>PULSE</h3>
-            <p>Student portal for grades, weekly timetable, balance and document requests.</p>
-            <span class="go">View live site ↗</span>
-          </div>
-        </a>
+        </article>
 
-        <a class="card mini" data-category="school" style="--tone:#fbbf24" href="https://dunkedoreo-cloud.github.io/ubytes-attendance-system/" target="_blank" rel="noopener noreferrer">
-          <div class="frame">
+        <article class="card project" data-category="school" style="--tone:#fbbf24">
+          <div class="p-info">
+            <div class="p-meta">
+              <span class="p-num">04</span>
+              <span class="tag">Campus · RFID Attendance</span>
+            </div>
+            <h3>UByTeS Attendance</h3>
+            <p class="p-desc">Hardware-ready RFID student attendance system built for the University of Bohol Young Thinkers Society’s assemblies and campus events.</p>
+            <ul class="p-points">
+              <li>Live USB RFID tap station with instant student profile lookup</li>
+              <li>Auto in/out logging and real-time attendance database</li>
+              <li>Executive dashboard with session controls and turnout tracking</li>
+            </ul>
+            <a class="btn p-cta" href="https://dunkedoreo-cloud.github.io/ubytes-attendance-system/" target="_blank" rel="noopener noreferrer">View live site ↗</a>
+          </div>
+          <div class="p-visual">
             <div class="devices">
               <div class="laptop"><img loading="lazy" decoding="async" src="images/12-ubytes-rfid-tap-station.jpg" alt="UByTeS RFID tap station" width="960" height="600"></div>
               <div class="phone"><img loading="lazy" decoding="async" src="images/13-ubytes-on-a-phone.jpg" alt="UByTeS on a phone" width="330" height="562"></div>
             </div>
           </div>
-          <div class="body">
-            <p class="tag">RFID attendance</p>
-            <h3>UByTeS Attendance</h3>
-            <p>Student attendance system for the Young Thinkers Society.</p>
-            <span class="go">View live site ↗</span>
-          </div>
-        </a>
+        </article>
 
-        <a class="card mini" data-category="business" style="--tone:#60a5fa" href="https://dunkedoreo-cloud.github.io/rr-water-pos/developer-portal/" target="_blank" rel="noopener noreferrer">
-          <div class="frame">
+        <article class="card project" data-category="business" style="--tone:#60a5fa">
+          <div class="p-info">
+            <div class="p-meta">
+              <span class="p-num">05</span>
+              <span class="tag">Business · Admin &amp; Telemetry</span>
+            </div>
+            <h3>POS Developer Cockpit</h3>
+            <p class="p-desc">Behind-the-scenes operations and developer dashboard built to monitor, audit, and maintain the R&amp;R Water Station POS.</p>
+            <ul class="p-points">
+              <li>Live station telemetry, refill volume performance, and profit reports</li>
+              <li>Unpaid debt ledgers, GCash portal, and expense tracking</li>
+              <li>Built-in SQL console, table explorer, and simulator tools</li>
+            </ul>
+            <a class="btn p-cta" href="https://dunkedoreo-cloud.github.io/rr-water-pos/developer-portal/" target="_blank" rel="noopener noreferrer">View live site ↗</a>
+          </div>
+          <div class="p-visual">
             <div class="devices solo">
               <div class="laptop"><img loading="lazy" decoding="async" src="images/04-image.jpg" alt="Developer dashboard" width="960" height="600"></div>
             </div>
           </div>
-          <div class="body">
-            <p class="tag">Admin dashboard</p>
-            <h3>POS Developer Cockpit</h3>
-            <p>Dashboard for the water station POS with simulators, ledgers and database tools.</p>
-            <span class="go">View live site ↗</span>
-          </div>
-        </a>
+        </article>
       </div>
     </section>
 
@@ -231,7 +283,10 @@
 
     <section id="about" class="center">
       <h2>About me</h2>
-      <p class="lead">I’m a computer science major who enjoys building websites, sometimes for no other reason than that an idea caught my attention. When I find something interesting and want to make it, I just do it. I want to have fun while building it, and I want the result to be unique. That curiosity has led me to projects like a point-of-sale system for a water refilling station and an attendance app for campus events. I learn best by building, because every project hands me a new problem to figure out. I’m always looking for the next idea worth trying, especially one that lets me experiment with design and make something people enjoy using.</p>
+      <div class="about-copy">
+        <p>I’m a computer science major who enjoys building websites, sometimes for no other reason than that an idea caught my attention. When I find something interesting and want to make it, I just do it. I want to have fun while building it, and I want the result to be unique.</p>
+        <p>That curiosity has led me to projects like a point-of-sale system for a water refilling station and an attendance app for campus events. I learn best by building, because every project hands me a new problem to figure out. I’m always looking for the next idea worth trying, especially one that lets me experiment with design and make something people enjoy using.</p>
+      </div>
     </section>
 
     <section id="contact" class="card center">
@@ -314,6 +369,6 @@
     <img decoding="async" src="images/43-query-the-database.jpg" alt="Query the database" width="1000" height="625">
   </template>
 
-  <script src="js/script.js?v=2"></script>
+  <script src="js/script.js?v=3"></script>
 </body>
 </html>

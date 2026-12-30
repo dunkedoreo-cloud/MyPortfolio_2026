@@ -55,7 +55,7 @@
   up.onclick = () => scrollTo({ top: 0 });
 
   // Project category filters driven by data-category attributes
-  const grid = document.querySelector('#work .grid');
+  const grid = document.querySelector('#work .projects');
   const cards = [...grid.children];
   const row = document.createElement('div');
   row.className = 'filters';
@@ -133,35 +133,27 @@ const updateAccent = () => {
 if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
   const allowMotion = matchMedia('(prefers-reduced-motion:no-preference)').matches;
 
-  // Single pointermove handler per card/tile for both edge glow and 3D tilt
-  document.querySelectorAll('#work .card, #inside .tile').forEach(c => {
+  // Edge glow on cards, tiles, and contact; 3D tilt only on #inside .tile
+  document.querySelectorAll('#work .card, #inside .tile, #contact').forEach(c => {
+    const canTilt = allowMotion && c.matches('#inside .tile');
     c.addEventListener('pointermove', e => {
       const r = c.getBoundingClientRect();
       const px = (e.clientX - r.left) / r.width;
       const py = (e.clientY - r.top) / r.height;
       c.style.setProperty('--mx', px * 100 + '%');
       c.style.setProperty('--my', py * 100 + '%');
-      if (allowMotion) {
+      if (canTilt) {
         const x = px - 0.5;
         const y = py - 0.5;
         c.style.transform = `perspective(1000px) rotateX(${-y * 9}deg) rotateY(${x * 11}deg) translateY(-6px)`;
       }
     });
-    if (allowMotion) {
+    if (canTilt) {
       c.addEventListener('pointerleave', () => {
         c.style.transform = '';
       });
     }
   });
-
-  const contact = document.getElementById('contact');
-  if (contact) {
-    contact.addEventListener('pointermove', e => {
-      const r = contact.getBoundingClientRect();
-      contact.style.setProperty('--mx', ((e.clientX - r.left) / r.width) * 100 + '%');
-      contact.style.setProperty('--my', ((e.clientY - r.top) / r.height) * 100 + '%');
-    });
-  }
 
   if (allowMotion) {
     const hero = document.querySelector('.hero');
@@ -243,7 +235,7 @@ if ('IntersectionObserver' in window) {
   );
 
   document
-    .querySelectorAll('h2, #work .eyebrow, #inside .eyebrow, .sub, #about .lead, .card, .tile')
+    .querySelectorAll('h2, #work .eyebrow, #inside .eyebrow, .sub, #about .about-copy, .card, .tile')
     .forEach((el, i) => {
       el.style.setProperty('--d', (i % 3) * 0.05 + 's');
       el.classList.add('reveal');
@@ -251,7 +243,7 @@ if ('IntersectionObserver' in window) {
     });
 } else {
   document
-    .querySelectorAll('h2, #work .eyebrow, #inside .eyebrow, .sub, #about .lead, .card, .tile')
+    .querySelectorAll('h2, #work .eyebrow, #inside .eyebrow, .sub, #about .about-copy, .card, .tile')
     .forEach(el => el.classList.add('in'));
 }
 
